@@ -1,0 +1,657 @@
+.hero-banner{
+    position: relative;
+    width: 97%;
+    height: 400px;
+    overflow: hidden;
+    border-radius: 20px;
+    margin: 10px auto 0;
+}
+
+.hero-banner img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    border-radius: 20px;
+}
+
+.hero-content {
+    position: absolute;
+    top: 40%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    z-index: 2;
+    background-color: transparent;
+}
+
+.hero-content h1{
+    font-size: 30px;
+    color: white;
+    width: 300px;
+}
+
+/* Search box container */
+#search-box {
+    z-index: 2;
+    position: absolute;
+    top: 60%;
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: white;
+    padding: 10px 20px;
+    border-radius: 10px;
+    box-shadow:  0 0 5px rgb(236, 236, 236);
+    width: 20em;
+    max-width: 90%;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+#search-box .sale-dropdown {
+    display: flexbox;
+    grid-template-columns: 1fr 2fr;
+    justify-content: center;
+    width: auto;
+}
+
+#search-box .sale-dropdown select{
+    width: 20% 80%;
+    box-sizing: border-box;
+    padding: 5px;
+    color: rgb(50, 0, 0);
+    font-size: 14px;
+    font-weight: 500;
+    border-radius: 5px;
+    border: transparent;
+    outline: transparent;
+}
+
+.search-input label i{
+    color: #666;
+}
+
+.search-input #search-bar {
+    padding: 10px;
+    font-size: 16px;
+    font-weight: 500;
+    width: 90%;
+    max-width: 500px;
+    border: transparent;
+    outline: transparent;
+}
+
+.search-input #search-button  {
+    width: 100%;
+    padding: 10px 12px;
+    font-size: 16px;
+    border-radius: 8px;
+    border: transparent;
+    outline: transparent;
+    background-color: rgb(180, 0, 0);
+    color: white;
+    font-weight: 500;
+    transition: 0.15s linear ;
+}
+
+.search-input #search-button:hover {
+    background-color: rgb(75, 0, 0);
+}
+
+.search-input #search-button:active {
+    color: rgb(180, 0, 0);
+    background-color: white;
+    border: 1px solid rgb(180, 0, 0);
+}
+
+/* Sections */
+.Section-1, .Section-2, .Section-3, .Section-4, .short-about-section {
+    padding: 50px 20px;
+}
+
+.btn-action {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+}
+
+/* Base tab style */
+.btn-action button, .btn-action .tab-btn {
+    cursor: pointer;
+    outline: none;
+    border: none;
+    padding: 10px 10px 5px;
+    background-color: transparent;
+    font-size: 14px;
+    font-weight: 500;
+    color: rgba(0, 0, 0, 0.5);
+    border-bottom: 2px solid rgba(0, 0, 0, 0.5);
+    transition: all 0.25s ease;
+}
+
+/* Hover & active pseudo-classes */
+.btn-action button:hover, .btn-action button:active {
+    color: black;
+    border-bottom: 2px solid black;
+}
+
+/* Explicit inactive tab (if you ever need to reset) */
+.btn-action .tab-btn {
+    /* repeats base color/underline for clarity */
+    color: rgba(0, 0, 0, 0.5);
+    border-bottom: 2px solid rgba(0, 0, 0, 0.5);
+}
+
+/* Active tab */
+.btn-action .tab-btn-active {
+    color: rgba(0, 0, 0, 1);
+    border-bottom: 2px solid rgba(0, 0, 0, 1);
+}
+
+/* Hidden by default; grids up when active */
+.btn-option {
+    display: none;
+    grid-template-rows: 1fr 1fr 1fr;
+    margin: 20px 0;
+    background-color: white;
+    padding: 20px 15px;
+    border-radius: 25px;
+    z-index: 10;
+}
+
+.btn-option.active {
+    display: grid;
+}
+
+/* Common option padding & text centring */
+.option-1, .option-2, .option-3 {
+    padding: 50px 20px;
+    text-align: center;
+}
+
+/* Divider between first two options */
+.option-1, .option-2 {
+    border-bottom: 1px solid rgba(180, 180, 180, 0.3);
+}
+
+/* Circular images */
+.btn-option img {
+    border-radius: 100%;
+    width: 150px;
+}
+
+/* Headings inside panels */
+.Section-1 h2 {
+    font-weight: 500;
+    padding: 10px 0;
+}
+
+/* Paragraph text */
+.btn-option p {
+    font-size: 15px;
+    color: rgb(56, 56, 56);
+    padding-bottom: 10px;
+}
+
+/* Buttons in each panel */
+.btn-option button {
+    padding: 8px 13px 10px;
+    font-size: 15px;
+    font-weight: 700;
+    border: 1px solid rgb(187, 0, 0);
+    border-radius: 10px;
+    background-color: white;
+    color: rgb(75, 0, 0);
+    transition: all 0.5s;
+}
+
+.btn-option button:hover, .btn-option button:active {
+    background-color: rgb(187, 0, 0);
+    color: white;
+}
+
+/*--------------------------------------------------------------------------------------------------------------------------*/
+/*Section 2*/
+.Section-2 {
+    left: 0;
+    right: 0;
+}
+
+.Section-2 h2 {
+    font-weight: 500;
+}
+
+.Section-2 p {
+    text-align: center;
+    padding-bottom: 20px;
+}
+
+/* editing the listing card */
+.swiper {
+    width: 100%;
+    height: 100%;
+    position: relative;
+}
+
+.slide {
+    background-color: white;
+    border-radius: 20px;
+    box-shadow: 0 0 10px rgb(235, 235, 235);
+}
+
+.slide img {
+    width: 100%;
+    height: 200px;
+    border-radius: 20px 20px 0 0;
+}
+
+.card-content {
+    padding: 5px 20px 20px 20px;
+    text-align: center;
+    color: rgb(73, 73, 73);
+}
+
+.card-content h4 {
+    font-size: 20px;
+    color: rgb(75, 0, 0);
+    padding-bottom: 10px;
+}
+
+.card-content-view {
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+    padding-top: 10px;
+    padding-bottom: 0px;
+    border-top: 1px solid rgb(230, 230, 230);
+    border-bottom: 1px solid rgb(230, 230, 230);
+}
+
+.card-address {
+    padding-top: 10px;
+    padding-bottom: 0px;
+    border-bottom: 1px solid rgb(230, 230, 230);
+}
+
+.card-description {
+    padding-top: 10px;
+}
+
+.swiper-button-prev, .swiper-button-next, .swiper-pagination {
+    color: rgb(75,0,0) !important;
+}
+
+/*-------------------------------------------------------------------------------------------------------------------------*/
+.Section-3 {
+    background-image: url(../../Media/Home/Mail\ Image.webp), url(../../Media/Home/Mail\ Image\ 2.png), url(../../Media/Home/Mail\ Image\ 3.png);
+    background-size: contain;
+    background-position: right bottom, left top, center;
+    background-repeat: no-repeat, no-repeat;
+    height: 300px;
+    margin-top: 100px;
+}
+
+.newsletter {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-content: end;
+    gap: 10px;
+    background-color: white;
+    padding: 30px 20px;
+    border-radius: 20px;
+    box-shadow: 0 0 10px rgb(235, 235, 235);
+}
+.content, .sign-up {
+    flex: 1;
+    width: 100%;
+}
+
+.content h2{
+    text-align: start;
+    font-size: 18px;
+}
+
+.sign-up {
+    align-content: center;
+}
+
+.sign-up button {
+    width: 100%;
+    font-weight: 600;
+    padding: 8px 15px;
+    border: none;
+    outline: none;
+    cursor: pointer;
+    background-color: rgb(187, 0, 0);
+    border-radius: 5px;
+    color: white;
+    transition: 0.3s ease;
+}
+
+.sign-up button:hover {
+    background-color: white;
+    border: 1px solid rgb(187, 0, 0);
+    color: rgb(75, 0, 0);
+}
+
+.sign-up button:active {
+    background-color: white;
+    border: 1px solid rgb(75, 0, 0);
+    color: rgb(187, 0, 0);
+}
+
+/* ------------------------------------------------------------------------------------------------------------------------- */
+.short-about-section {
+    left: 0;
+    right: 0;
+    background-color: rgb(255, 251, 243);
+}
+
+.short-about h2 {
+    color: #222;
+}
+
+.border {
+    width: 20%;
+    border-bottom: 2px solid rgb(75, 0, 0);
+    margin: 10px 0;
+}
+
+.short-about p {
+    color: rgb(26, 26, 26);
+    font-weight: 500;
+}
+/* -------------------------------------------------------------------------------------------------------------------------- */
+.Section-4 {
+    background-color: white;
+}
+
+.about-team h2 {
+    font-size: 12px;
+    color: gray;
+    text-align: start;
+}
+
+.about-team h3 {
+    font-size: 30px;
+    color: rgb(75, 0, 0);
+    font-weight: 700;
+}
+
+/* Ensure the slide itself uses flex to centre its contents */
+.swiper-slide.agent-card {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px 0;
+}
+  
+/* Style the card link container */
+.agent-card a {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-decoration: none;
+    background: #fff;
+    padding: 20px;
+    border-radius: 16px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    transition: transform 0.3s, box-shadow 0.3s;
+    width: 200px; 
+}
+  
+/* Hover effect */
+.agent-card a:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+  
+/* Agent image */
+.agent-card img {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 12px;
+}
+  
+/* Decorative border line */
+.agent-card .border {
+    width: 40px;
+    height: 3px;
+    background-color: rgb(75, 0, 0);
+    margin: 8px 0;
+}
+
+/* Agent details */
+.agent-details {
+    text-align: center;
+}
+  
+.agent-details .agent-name {
+    font-size: 18px;
+    font-weight: 600;
+    color: rgb(30, 30, 30);
+    margin-bottom: 4px;
+}
+  
+.agent-details .agent-role {
+    font-size: 14px;
+    color: rgb(100, 100, 100);
+    line-height: 1.4;
+}
+  
+/* Tablet View Design *Responsive* */
+@media screen and (min-width: 768px) {
+    /* Hero Section */
+    .hero-banner {
+        height: 350px;
+        border-radius: 16px;
+    }
+  
+    .hero-content h1 {
+        font-size: 35px;
+    }
+  
+    #search-box {
+        bottom: 20px;
+        width: 90%;
+        height: 80px;
+        padding: 10px 20px;
+        flex-direction: row;     /* side-by-side */
+        flex-wrap: wrap;
+        justify-content: center;
+        align-items: center;
+        gap: 12px;
+    }
+  
+    .sale-dropdown {
+        flex: 1;
+        min-width: 120px;
+    }
+
+    #search-box .sale-dropdown select{
+        padding: 5px;
+    }
+  
+    .search-input {
+        flex: 1;
+        min-width: 180px;
+        display: flex;
+        justify-content: center;
+        align-content: center;
+        gap: 2px;
+    }
+
+    .search-input label {
+        top: 50%;
+        transform: translateY(30%);
+    }
+  
+    .search-input #search-bar {
+        flex: 1;
+        padding: 5px;
+    }
+  
+    .search-input #search-button {
+        width: auto;
+    }
+
+    /* Sections get wider gutters */
+    .Section-1, .Section-2, .Section-3, .Section-4, .short-about-section {
+      padding: 50px 40px;
+    }
+  
+    /* Tabs row */
+    .btn-action {
+      flex-direction: row;
+    }
+  
+    /* Three panels side-by-side */
+    .btn-option {
+        display: none;
+        grid-template-columns: 1fr 1fr 1fr;
+        grid-template-rows: none;
+    }
+
+    .option-1, .option-2 {
+        border-right: 1px solid rgba(180, 180, 180, 0.3);
+        border-bottom: 0px solid rgba(180, 180, 180, 0.3);
+    }
+  
+    /* Swiper: two slides */
+    .swiper {
+      width: 100%;
+    }
+    .swiper-slide {
+      width: calc(50% - 8px); /* two across, with gap */
+    }
+  
+    /* Increase banner of .Section-2 heading */
+    .Section-2 h2 {
+      font-size: 24px;
+    }
+}
+
+/* Desktop View Design *Responsive* */
+@media screen and (min-width: 1024px) {
+    .hero-banner {
+        height: 450px;
+        border-radius: 16px;
+    }
+  
+    .hero-content h1 {
+        font-size: 40px;
+        width: 500px;
+    }
+  
+    #search-box {
+        bottom: 20px;
+        width: 81%;
+        height: 80px;
+        padding: 10px 20px;
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: space-evenly;
+        align-items: center;
+        gap: 12px;
+    }
+  
+    .sale-dropdown {
+        flex: 1;
+        min-width: 120px;
+    }
+
+    #search-box .sale-dropdown select{
+        padding: 5px;
+        font-size: 18px;
+    }
+  
+    .search-input {
+        flex: 1.9;
+        min-width: 180px;
+        display: flex;
+        justify-content: center;
+        align-content: center;
+        gap: 2px;
+        font-size: 18px;
+        padding: 0 0;
+    }
+
+    .search-input label {
+        top: 50%;
+        transform: translateY(23%);
+    }
+  
+    .search-input #search-bar {
+        flex: 1;
+        padding: 5px;
+    }
+  
+    .search-input #search-button {
+        width: auto;
+    }
+
+    /* Wider page padding */
+    .Section-1, .Section-2, .Section-3, .Section-4, .short-about-section {
+      padding: 50px 150px;
+    }
+  
+    /* Tabs back to desktop look */
+    .btn-action button, .btn-action .tab-btn {
+        font-size: 16px;
+        padding: 12px 20px 8px;
+    }
+  
+    /* Panels: fixed three-column layout */
+    .btn-option {
+        grid-template-columns: repeat(3, 1fr);
+        margin: 20px 0;
+    }
+  
+    /* Swiper: three slides visible */
+    .swiper-slide {
+        width: calc(33.333% - 10px);
+    }
+
+    .swiper {
+        height: 480px;
+        position: relative;
+    }
+  
+    /* Newsletter */
+    .newsletter {
+        width: 600px;
+        left: 50%;
+        transform: translateX(40%);
+        flex-direction: row;
+        gap: 20px;
+    }
+    .content, .sign-up {
+        flex: 3;
+    }
+    .sign-up {
+        flex: 1;
+      }
+  
+    /* Short-about: side-by-side */
+    .short-about h2 {
+        color: rgb(75, 0, 0);
+        font-size: 30px;
+    }
+    
+    .border {
+        width: 10%;
+        border-bottom: 2px solid rgb(75, 0, 0);
+    }
+    
+    .short-about p {
+        color: rgb(26, 26, 26);
+        padding-top: 8px;
+        font-size: 16px;
+        font-weight: 500;
+    }
+}

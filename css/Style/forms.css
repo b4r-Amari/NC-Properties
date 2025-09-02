@@ -1,0 +1,104 @@
+/* Full-screen dimming overlay */
+.form-overlay {
+    display: none;              /* hidden by default */
+    position: fixed;
+    inset: 0;                   /* top:0; right:0; bottom:0; left:0; */
+    background: rgba(0, 0, 0, 0.5);
+    z-index: 8;                 /* below the form */
+}
+  
+/* Popup container: centered in viewport */
+.form-popup {
+    display: none;              /* hidden by default */
+    position: fixed;            /* fixed to viewport */
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 9;                 /* above overlay */
+    width: 90%;
+    max-width: 320px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+/* Inner form styling */
+.form-container {
+    background-color: #fff;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+/* Form heading */
+.form-container h2 {
+    margin-top: 0;
+    margin-bottom: 15px;
+    font-size: 1.25rem;
+    text-align: center;
+    color: #333;
+}
+
+/* Inputs */
+.form-container input[type="text"],
+.form-container input[type="email"],
+.form-container input[type="password"],
+.form-container textarea {
+    width: 100%;
+    padding: 12px;
+    margin: 8px 0 16px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+
+/* Textarea for messages (optional) */
+.form-container textarea {
+    resize: vertical;
+    min-height: 80px;
+}
+
+/* Buttons */
+.form-container .btn {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 10px;
+    border: none;
+    border-radius: 4px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background 0.3s, opacity 0.3s;
+}
+
+.form-container .btn.send {
+    background-color: #04AA6D;
+    color: #fff;
+}
+
+.form-container .btn.cancel {
+    background-color: #d33;
+    color: #fff;
+}
+
+/* Hover states */
+.form-container .btn:hover {
+    opacity: 0.9;
+}
+
+/* Open-button restyle (if needed) */
+.open-button {
+    background-color: #555;
+    color: #fff;
+    padding: 14px 20px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    position: fixed;
+    bottom: 23px;
+    right: 28px;
+    z-index: 7; /* below overlay */
+    transition: opacity 0.3s;
+}
+
+.open-button:hover {
+    opacity: 1;
+}

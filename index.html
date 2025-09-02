@@ -1,0 +1,681 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="NC Properties" content="Key to your dream home.">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="shortcut icon" href="Media/Logo/NC_Properties White.png" type="image/x-icon">
+        <title>NC Properties</title>
+        
+        <!--https links fonts &7 awesome fonts-->
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Lato&family=Roboto:ital,wght@0,400;0,500;1,700&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+        <!--CSS links-->
+        <link rel="stylesheet" href="css/Body/general.css">
+        <link rel="stylesheet" href="css/Style/forms.css">
+        <link rel="stylesheet" href="css/Style/home.css">
+        <link rel="stylesheet" href="css/Style/swiper-bundle.min.css">
+
+        
+    </head>
+
+    <body>
+        <!-- header -->
+        <header class="site-header">
+            <div class="header-container">
+                <!-- Logo -->
+                <div class="logo">
+                    <a href="index.html"><img src="Media/Logo/NC_Properties White.png"></a>
+                </div>
+                
+                <!-- Whole Navagation Section -->
+                <section>
+                    <!-- Navigation -->
+                    <nav class="navigation">
+                        <ul class="nav-list">
+                            <li class="nav-item ">
+                                <a href="html/buy.html">BUY</a>
+                                <ul class="dropdown-menu">
+                                    <li><a href="html/buy.html">For Sale</a></li>
+                                    <li><a href="html/buy-land.html">On Show</a></li>
+                                    <li><a href="html/buy-land.html">Sold</a></li>
+                                    <li><a href="html/auction.html">Auction</a></li>
+                                </ul>
+                            </li>
+                            <li class="nav-item">
+                                <a href="html/sell.html" >SELL</a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="#" >RENT</a>
+                                <ul class="dropdown-menu">
+                                    <li><a href="html/buy.html">Properties to Rent</a></li>
+                                    <li><a href="html/buy-land.html">Find Letting Agents</a></li>
+                                </ul>
+                            </li>
+                            <li class="nav-item">
+                                <a href="#" >ABOUT</a>
+                                <ul class="dropdown-menu">
+                                    <li><a href="html/about-us.html">About Us</a></li>
+                                    <li><a href="html/our-team.html">Our Team</a></li>
+                                </ul>
+                            </li>
+                            <li class="nav-item">
+                                <a href="html/contact-us.html" >CONTACT US</a>
+                            </li>
+                        </ul>
+                    </nav>
+
+                    <div class="divider"></div>
+
+                    <!-- Account Icons -->
+                    <div class="account-icons">
+                        <a href="#wishlist-page" title="Wishlist">
+                            <i class="fa-solid fa-heart"></i>
+                        </a>
+                        <a href="#user-account-page" title="Account">
+                            <i class="fa-solid fa-user"></i>
+                        </a>
+                    </div>
+
+                    <!-- The side navigation menu -->
+                    <div class="mobile-menu">
+                        <!-- Hidden checkbox to toggle menu -->
+                        <input type="checkbox" id="check">
+                      
+                        <div class="btn_one">
+                          <label for="check">
+                            <i class="fa-solid fa-bars"></i>
+                          </label>
+                        </div>
+                      
+                        <!-- Overlay -->
+                        <div class="overlay"></div>
+                      
+                        <!-- Side navigation panel -->
+                        <div id="Side-nav" class="side-nav">
+                          <!-- Close button -->
+                          <label for="check" class="closebtn"><i class="fas fa-times"></i></label>
+                
+                          <ul>
+                            <li class="submenu-dropdown" tabindex="0">
+                                <label>Buy <i class="fas fa-chevron-down submenu-indicator"></i></label>
+                                <ul class="sub-list">
+                                    <li><a href="html/buy.html">For Sale</a></li>
+                                    <li><a href="html/buy-land.html">On Show</a></li>
+                                    <li><a href="html/buy-land.html">Sold</a></li>
+                                    <li><a href="html/auction.html">Auction</a></li>
+                                </ul>
+                            </li>
+                      
+                            <li><a href="html/sell.html">Sell</a></li>
+                      
+                            <li class="submenu-dropdown" tabindex="0">
+                              <label>Rent <i class="fas fa-chevron-down submenu-indicator"></i></label>
+                              <ul class="sub-list">
+                                <li><a href="html/rent/residential.html">Residential Rent</a></li>
+                                <li><a href="html/rent/commercial.html">Commercial Rent</a></li>
+                                <li><a href="html/rent/holiday.html">Holiday Rentals</a></li>
+                              </ul>
+                            </li>
+                      
+                            <li class="submenu-dropdown" tabindex="0">
+                              <label>About<i class="fas fa-chevron-down submenu-indicator"></i></label>
+                              <ul class="sub-list">
+                                <li><a href="html/about-us.html">About Us</a></li>
+                                <li><a href="html/our-team.html">Our Team</a></li>
+                              </ul>
+                            </li>
+                      
+                            <li><a href="html/contact-us.html">Contact Us</a></li>
+                          </ul>
+                        </div>
+                    </div> 
+                </section>
+                
+            </div>
+        </header>
+
+        <!-- Page content -->
+        <main>
+            <!-- Hero banner -->
+            <section class="hero-banner">
+                <img src="Media/Home/Home-03-Desktop.webp" alt="Hero Banner">
+
+                <div class="hero-content">
+                    <h1>We have space for you</h1>
+                </div>
+                
+                <div id="search-box">
+                    <div class="sale-dropdown">
+                        <select name="sale-option" id="sale-option">
+                            <option value="For Sale">For Sale</option>
+                            <option value="To Let">To Let</option>
+                        </select>
+
+                        <select name="property-type" id="property-type">
+                            <option value="Residential">Residential</option>
+                            <option value="Residential Development">Residential Development</option>
+                            <option value="Residential Estate">Residential Estate</option>
+                            <option value="Residential Vacant Land">Residential Vacant Land</option>
+                            <option value="Commercial">Commercial</option>
+                            <option value="Industrial">Industrial</option>
+                            <option value="Agricultural">Agricultural</option>
+                            <option value="Farms & Small Holdings">Farms & Small Holdings</option>
+    
+                        </select>
+                    </div>
+                    <div class="search-input">
+                        <label for="search"><i class="fa-solid fa-magnifying-glass"></i></label>
+                        <input type="search" id="search-bar" autocomplete="on" placeholder="Enter city, suburb or area">
+                        <input id="search-button" type="button" value="Search">
+                    </div>
+                </div>
+            </section>
+
+            <!-- Listing slider section -->
+            <section class="Section-2">
+                <div class="Heading">
+                    <h2>View Listings</h2>
+                    <p>Browse houses for sale and to rent listed by registered estate agents.</p>
+                </div>
+
+                <!-- slider listings -->
+                <div class="slider-list">
+                    <div  class="swiper">
+                        <div class="listings swiper-wrapper">
+                            <div class="slide swiper-slide">
+                                <a href="#">
+                                <img src="Media/House 1/Picture 1.jpg" alt="Back Garden">
+                                <div class="card-content">
+                                    <h4>R7,500,000</h4>
+                                    <div class="card-content-view">
+                                    <p><i class="fa-solid fa-bed"></i> 4</p>
+                                    <p><i class="fa-solid fa-bath"></i> 3</p>
+                                    <p><i class="fa-solid fa-car"></i> 3</p>
+                                    <p><i class="fa-solid fa-house"></i> 386 m²</p>
+                                    <p><i class="fas fa-expand-arrows-alt"></i> 1983 m²</p>
+                                    </div>
+                                    <div class="card-address">
+                                    <p><i class="fa-solid fa-location-dot"></i> 31 Saint Andrews Road, Hurlingham</p>
+                                    </div>
+                                    <div class="card-description">
+                                    <p>Elegantly designed family home in the heart of Hurlingham, featuring a bright open-plan living area, bespoke kitchen with granite counters, and a private manicured garden—perfect for summer entertaining.</p>
+                                    </div>
+                                </div>
+                                </a>
+                            </div>
+                            
+                            <div class="slide swiper-slide">
+                                <a href="#">
+                                    <img src="Media/House 2/Picture 1.jpeg" alt="Waterfall Country Estate">
+                                    <div class="card-content">
+                                    <h4>R23,000,000</h4>
+                                    <div class="card-content-view">
+                                        <p><i class="fa-solid fa-bed"></i> 5</p>
+                                        <p><i class="fa-solid fa-bath"></i> 5.5</p>
+                                        <p><i class="fa-solid fa-car"></i> 4</p>
+                                        <p><i class="fa-solid fa-house"></i> 850 m²</p>
+                                        <p><i class="fas fa-expand-arrows-alt"></i> 1 455 m²</p>
+                                    </div>
+                                    <div class="card-address">
+                                        <p><i class="fa-solid fa-location-dot"></i> Waterfall Country Estate</p>
+                                    </div>
+                                    <div class="card-description">
+                                        <p>Spacious entertainer’s dream with multiple lounge areas, a full home cinema, and seamless indoor-outdoor flow onto a covered patio—ideal for hosting guests year-round.</p>
+                                    </div>
+                                    </div>
+                                </a>
+                            </div>
+                            
+                            <div class="slide swiper-slide">
+                                <a href="#">
+                                    <img src="Media/House 3/Picture 1.jpeg" alt="Mooikloof Heights">
+                                    <div class="card-content">
+                                    <h4>R17,690,000</h4>
+                                    <div class="card-content-view">
+                                        <p><i class="fa-solid fa-bed"></i> 5</p>
+                                        <p><i class="fa-solid fa-bath"></i> 5</p>
+                                        <p><i class="fa-solid fa-car"></i> 5</p>
+                                        <p><i class="fa-solid fa-house"></i> 1 300 m²</p>
+                                        <p><i class="fas fa-expand-arrows-alt"></i> 8 700 m²</p>
+                                    </div>
+                                    <div class="card-address">
+                                        <p><i class="fa-solid fa-location-dot"></i> Mooikloof Heights</p>
+                                    </div>
+                                    <div class="card-description">
+                                        <p>Architecturally striking residence perched on expansive grounds, boasting floor-to-ceiling windows, a sleek chef’s kitchen, and a resort-style pool framed by rolling lawns.</p>
+                                    </div>
+                                    </div>
+                                </a>
+                            </div>
+                            
+                            <div class="slide swiper-slide">
+                                <a href="#">
+                                    <img src="Media/House 6/Picture 1.jpeg" alt="Golden Fields Estate">
+                                    <div class="card-content">
+                                    <h4>R3,050,000</h4>
+                                    <div class="card-content-view">
+                                        <p><i class="fa-solid fa-bed"></i> 3</p>
+                                        <p><i class="fa-solid fa-bath"></i> 2</p>
+                                        <p><i class="fa-solid fa-car"></i> 2</p>
+                                        <p><i class="fa-solid fa-house"></i> 170 m²</p>
+                                        <p><i class="fas fa-expand-arrows-alt"></i> 422 m²</p>
+                                    </div>
+                                    <div class="card-address">
+                                        <p><i class="fa-solid fa-location-dot"></i> Golden Fields Estate</p>
+                                    </div>
+                                    <div class="card-description">
+                                        <p>Charming modern home offering low-maintenance luxury, featuring a bright family lounge, contemporary kitchen, and sun-drenched courtyard—a perfect starter or downsizer property.</p>
+                                    </div>
+                                    </div>
+                                </a>
+                            </div>
+                            
+                            <div class="slide swiper-slide">
+                                <a href="#">
+                                    <img src="Media/House 4/Picture 1.jpeg" alt="Southdowns Estate">
+                                    <div class="card-content">
+                                    <h4>R19,800,000</h4>
+                                    <div class="card-content-view">
+                                        <p><i class="fa-solid fa-bed"></i> 6</p>
+                                        <p><i class="fa-solid fa-bath"></i> 6.5</p>
+                                        <p><i class="fa-solid fa-car"></i> 2</p>
+                                        <p><i class="fa-solid fa-house"></i> 866 m²</p>
+                                        <p><i class="fas fa-expand-arrows-alt"></i> 1 780 m²</p>
+                                    </div>
+                                    <div class="card-address">
+                                        <p><i class="fa-solid fa-location-dot"></i> Southdowns Estate</p>
+                                    </div>
+                                    <div class="card-description">
+                                        <p>Grand estate living with a formal lounge, private study, and guest wing. Enjoy alfresco dining by the pool and lush manicured gardens in a gated community.</p>
+                                    </div>
+                                    </div>
+                                </a>
+                            </div>
+                            
+                            <div class="slide swiper-slide">
+                                <a href="#">
+                                    <img src="Media/House 5/Picture 1.jpeg" alt="Copperleaf Golf & Country Estate">
+                                    <div class="card-content">
+                                    <h4>R18,950,000</h4>
+                                    <div class="card-content-view">
+                                        <p><i class="fa-solid fa-bed"></i> 11</p>
+                                        <p><i class="fa-solid fa-bath"></i> 10</p>
+                                        <p><i class="fa-solid fa-car"></i> 6</p>
+                                        <p><i class="fa-solid fa-house"></i> 1 124 m²</p>
+                                        <p><i class="fas fa-expand-arrows-alt"></i> 1 203 m²</p>
+                                    </div>
+                                    <div class="card-address">
+                                        <p><i class="fa-solid fa-location-dot"></i> Copperleaf Golf & Country Estate</p>
+                                    </div>
+                                    <div class="card-description">
+                                        <p>Stately luxury manor nestled on pristine fairways, offering grand volumes, a private spa, and an entertainer’s patio overlooking the golf course—resort-style living at home.</p>
+                                    </div>
+                                    </div>
+                                </a>
+                            </div>
+                        </div>
+        
+                        <!-- If we need navigation buttons -->
+                        <div class="swiper-button-prev"></div>
+                        <div class="swiper-button-next"></div>
+                    </div>
+                </div>
+
+                
+            </section>
+
+            <!-- CTA TABS -->
+            <section class="Section-1">
+                <div class="Heading">
+                    <h2>Discover all things property</h2>
+                </div>
+
+                <div class="btn-action">
+                    <button class="tab-btn-active" data-target="buyer-option">Buying</button>
+                    <button class="tab-btn"       data-target="renter-option">Renting</button>
+                    <button class="tab-btn"       data-target="seller-option">Selling</button>
+                </div>
+
+                <div class="tabs">
+                    <div id="buyer-option" class="btn-option active">
+                        <div class="option-1">
+                            <div class="img-opt">
+                                <img src="Media/Home/Property Alert.png" alt="Property Alert">
+                            </div>
+                            <div class="opt-1-content">
+                                <h3>Property Alerts</h3>
+                                <p>Sign up for an account and receive property alerts when new properties match your search criteria.</p>
+                                <button onclick="openForm()">Sign Up Now</button>
+                                
+                                <div id="form-overlay" class="form-overlay" onclick="closeForm()"></div>
+
+                                <!-- the popup form -->
+                                <div class="form-popup" id="myForm">
+                                    <form action="/submit" class="form-container">
+                                        <h2>Contact Us</h2>
+
+                                        <label for="name"><b>Name</b></label>
+                                        <input type="text" placeholder="Your name" name="name" required>
+
+                                        <label for="email"><b>Email</b></label>
+                                        <input type="text" placeholder="Your email" name="email" required>
+
+                                        <button type="submit" class="btn">Send</button>
+                                        <button type="button" class="btn cancel" onclick="closeForm()">Close</button>
+                                    </form>
+                                </div>
+                            </div>
+                        </div>
+        
+                        <div class="option-2">
+                            <div class="img-opt">
+                                <img src="Media/Home/Sold Prices.png" alt="Sold Prices">
+                            </div>
+                            <div class="opt-2-content">
+                                <h3>Sold Prices</h3>
+                                <p>Find the value of any property in South Africa. <br><br></p>
+                                <button>View Sold Prices</button>
+                            </div>
+                        </div>
+        
+                        <div class="option-3">
+                            <div class="img-opt">
+                                <img src="Media/Home/Looking to Buy.png" alt="Looking to buy">
+                            </div>
+                            <div class="opt-3-content">
+                                <h3>Looking to buy?</h3>
+                                <p>Get all the information you need when buying a property with our comprehensive property guides.</p>
+                                <button>View Property Guides</button>
+                            </div>
+                        </div>
+                    </div>
+        
+                    <div id="renter-option" class="btn-option">
+                        <div class="option-1">
+                            <div class="img-opt">
+                                <img src="Media/Home/Find letting agents.jpeg" alt="Property Alert">
+                            </div>
+                            <div class="opt-1-content">
+                                <h3>Find Letting Agents</h3>
+                                <p>Find trusted letting agents near you.</p><br>
+                                <button>Search Letting Agents</Search></button>
+                            </div>
+                        </div>
+        
+                        <div class="option-2">
+                            <div class="img-opt">
+                                <img src="Media/Home/Property Alert.png" alt="Sold Prices">
+                            </div>
+                            <div class="opt-2-content">
+                                <h3>Property Alerts</h3>
+                                <p>Sign up for an account and receive property alerts when new properties match your search criteria.</p>
+                                <button>Sign Up Now</button>
+
+                            </div>
+                        </div>
+        
+                        <div class="option-3">
+                            <div class="img-opt">
+                                <img src="Media/Home/Rental Advice.jpeg" alt="Looking to buy">
+                            </div>
+                            <div class="opt-3-content">
+                                <h3>Rental Advice</h3>
+                                <p>Explore our collection of helpful articles and valuable tips to navigate the rental market like a pro.</p>
+                                <button>Explore Articles</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div id="seller-option" class="btn-option">
+                        <div class="option-1">
+                            <div class="img-opt">
+                                <img src="Media/Home/Automated Property Valuations.png" alt="Property Alert">
+                            </div>
+                            <div class="opt-1-content">
+                                <h3>Automated Property Valuations</h3>
+                                <p>Curious about the value of your property? Get a free automated property valuation today!</p>
+                                <button>Get Started</Search></button>
+                            </div>
+                        </div>
+        
+                        <div class="option-2">
+                            <div class="img-opt">
+                                <img src="Media/Home/Sold Prices.png" alt="Sold Prices">
+                            </div>
+                            <div class="opt-2-content">
+                                <h3>Sold Prices</h3>
+                                <p>Find the value of any property in South Africa.</p><br>
+                                <button>View Sold Prices</button>
+                            </div>
+                        </div>
+        
+                        <div class="option-3">
+                            <div class="img-opt">
+                                <img src="Media/Home/Looking to Buy.png" alt="Looking to buy">
+                            </div>
+                            <div class="opt-3-content">
+                                <h3>Looking to sell?</h3>
+                                <p>Get all the information you need when selling a property with our comprehensive property guides.</p>
+                                <button>View Property Guides</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Short About --> 
+            <section class="short-about-section">
+                <div class="short-about">
+                    <h2>Welcome to Nelson Chauke Properties</h2>
+                    <div class="border"></div>
+                    <p>At Nelson Chauke Properties, we pride ourselves on offering a personalised and professional real estate experience tailored to your needs. Whether you're buying, selling, or renting, we are here to make your property journey seamless, rewarding, and stress-free.</p><br>
+                    <p>Our dedicated team brings extensive market knowledge, local expertise, and a genuine passion for property to every client we serve. We take the time to truly understand your goals, ensuring that each recommendation we make is aligned with your lifestyle and vision.</p><br>
+                    <p>With a commitment to integrity, excellence, and outstanding customer care, Nelson Chauke Properties has become a trusted name in the industry. From first-time buyers to seasoned investors, we offer guidance, support, and top-tier service throughout the entire process.</p><br>
+                    <p>Thank you for choosing Nelson Chauke Properties. We look forward to helping you discover your next home, investment, or dream property, with confidence and peace of mind.</p>
+                </div>
+            </section>
+
+            <!-- Newsletter section -->
+            <section class="Section-3">
+                <div class="newsletter">
+                    <div class="content">
+                        <h2>Subscribe to our newsletter</h2>
+                        <p>Get the lastest peroperty new and advice delivered straight to your inbox.</p>
+                    </div>
+                    <div class="sign-up">
+                        <button>Sign Up</button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Agents -->
+            <section class="Section-4">
+                <div class="about-team">
+                    <h2>Our Team</h2>
+                    <h3>Meet the Nelson Chauke Properties Agents</h3>
+                    <div class="border"></div>
+                </div>
+                <div class="swiper">
+                    <div class="agents swiper-wrapper">
+                        <!-- each slide -->
+                        <div class="agent-card swiper-slide">
+                            <a href="#">
+                                <img src="Media/Agent/Male.png" alt="Nelson Chauke Agent">
+                                <div class="border"></div>
+                                <div class="agent-details">
+                                    <h4 class="agent-name">Agent Name</h4>
+                                    <p class="agent-role">Assistant to Marussia van der Merwe</p>
+                                </div>
+                            </a>
+                        </div>
+                        <div class="agent-card swiper-slide">
+                            <a href="#">
+                                <img src="Media/Agent/Female.jpeg" alt="Nelson Chauke Agent">
+                                <div class="border"></div>
+                                <div class="agent-details">
+                                    <h4 class="agent-name">Agent Name</h4>
+                                    <p class="agent-role">Assistant to Marussia van der Merwe</p>
+                                </div>
+                            </a>
+                        </div>
+                        <div class="agent-card swiper-slide">
+                            <a href="#">
+                                <img src="Media/Agent/Male.png" alt="Nelson Chauke Agent">
+                                <div class="border"></div>
+                                <div class="agent-details">
+                                    <h4 class="agent-name">Agent Name</h4>
+                                    <p class="agent-role">Assistant to Marussia van der Merwe</p>
+                                </div>
+                            </a>
+                        </div>
+                        <div class="agent-card swiper-slide">
+                            <a href="#">
+                                <img src="Media/Agent/Female.jpeg" alt="Nelson Chauke Agent">
+                                <div class="border"></div>
+                                <div class="agent-details">
+                                    <h4 class="agent-name">Agent Name</h4>
+                                    <p class="agent-role">Assistant to Marussia van der Merwe</p>
+                                </div>
+                            </a>
+                        </div>
+                        <div class="agent-card swiper-slide">
+                            <a href="#">
+                                <img src="Media/Agent/Male.png" alt="Nelson Chauke Agent">
+                                <div class="border"></div>
+                                <div class="agent-details">
+                                    <h4 class="agent-name">Agent Name</h4>
+                                    <p class="agent-role">Assistant to Marussia van der Merwe</p>
+                                </div>
+                            </a>
+                        </div>
+                        <div class="agent-card swiper-slide">
+                            <a href="#">
+                                <img src="Media/Agent/Female.jpeg" alt="Nelson Chauke Agent">
+                                <div class="border"></div>
+                                <div class="agent-details">
+                                    <h4 class="agent-name">Agent Name</h4>
+                                    <p class="agent-role">Assistant to Marussia van der Merwe</p>
+                                </div>
+                            </a>
+                        </div>
+                        <div class="agent-card swiper-slide">
+                            <a href="#">
+                                <img src="Media/Agent/Male.png" alt="Nelson Chauke Agent">
+                                <div class="border"></div>
+                                <div class="agent-details">
+                                    <h4 class="agent-name">Agent Name</h4>
+                                    <p class="agent-role">Assistant to Marussia van der Merwe</p>
+                                </div>
+                            </a>
+                        </div>
+                        <div class="agent-card swiper-slide">
+                            <a href="#">
+                                <img src="Media/Agent/Female.jpeg" alt="Nelson Chauke Agent">
+                                <div class="border"></div>
+                                <div class="agent-details">
+                                    <h4 class="agent-name">Agent Name</h4>
+                                    <p class="agent-role">Assistant to Marussia van der Merwe</p>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- pagination & nav INSIDE the same .swiper -->
+                    <div class="swiper-button-prev"></div>
+                    <div class="swiper-button-next"></div>
+                </div>
+            </section>
+        </main>
+        
+        <!-- Footer -->
+        <footer class="site-footer">
+            <!-- top area: logo, columns, socials -->
+            <div class="footer-top">
+              <!-- logo -->
+              <div class="footer-logo">
+                <img src="Media/Logo/NC_Properties White.png" alt="NC Properties Logo">
+              </div>
+          
+              <!-- link columns -->
+              <div class="footer-columns">
+                <div class="footer-col">
+                  <h4>Property For Sale</h4>
+                  <ul>
+                    <li><a href="#">Residential For Sale</a></li>
+                    <li><a href="#">Commercial For Sale</a></li>
+                    <li><a href="#">Developments</a></li>
+                    <li><a href="#">Repossessions</a></li>
+                    <li><a href="#">Farms For Sale</a></li>
+                    <li><a href="#">Sell Your Property</a></li>
+                  </ul>
+                </div>
+                <div class="footer-col">
+                  <h4>Property To Rent</h4>
+                  <ul>
+                    <li><a href="#">Residential To Rent</a></li>
+                    <li><a href="#">Commercial To Rent</a></li>
+                    <li><a href="#">Rent Your Property</a></li>
+                    <li><a href="#">Find A Letting Agent</a></li>
+                  </ul>
+                </div>
+                <div class="footer-col">
+                  <h4>Advice</h4>
+                  <ul>
+                    <li><a href="#">Property Advice</a></li>
+                    <li><a href="#">Property News</a></li>
+                    <li><a href="#">Neighbourhood Guides</a></li>
+                    <li><a href="#">Decor & Lifestyle Tips</a></li>
+                  </ul>
+                </div>
+                <div class="footer-col">
+                  <h4>Tools</h4>
+                  <ul>
+                    <li><a href="#">Bond Calculator</a></li>
+                    <li><a href="#">Affordability Calc</a></li>
+                    <li><a href="#">Find An Attorney</a></li>
+                    <li><a href="#">Download Our App</a></li>
+                  </ul>
+                </div>
+                <div class="footer-col">
+                  <h4>Company</h4>
+                  <ul>
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#">Careers</a></li>
+                    <li><a href="#">Contact</a></li>
+                  </ul>
+                </div>
+              </div>
+          
+              <!-- social icons -->
+              <div class="footer-social">
+                <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+              </div>
+            </div>
+          
+            <!-- bottom bar: copyright + small links -->
+            <div class="footer-bottom">
+              <p>&copy; 2025 NC Properties (Pty) Ltd. All Rights Reserved.</p>
+              <ul class="footer-links">
+                <li><a href="#">Privacy Policy</a></li>
+                <li><a href="#">PAIA Manual</a></li>
+                <li><a href="#">Terms &amp; Conditions</a></li>
+                <li><a href="#">Cookie Preferences</a></li>
+              </ul>
+            </div>
+        </footer>
+          
+        <!-- linking swiper js -->
+        <script src="js/tabs.js"></script>
+        <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+        <script src="js/swiper.js"></script>
+        <script src="js/forms.js"></script>
+    </body>
+</html>

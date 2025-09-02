@@ -1,0 +1,205 @@
+/* Utility Container */
+.container {
+    width: 90%;
+    max-width: var(--max-width);
+    margin: 0 auto;
+    padding: 2rem 0;
+}
+  
+/* Hero Intro */
+.about-hero {
+    background-color: var(--brand-deep);
+    color: #fff;
+    text-align: center;
+    padding: 4rem 1rem;
+}
+.about-hero h1 {
+    font-size: 2.5rem;
+    margin-bottom: 0.5rem;
+}
+.about-hero p {
+    font-size: 1.125rem;
+    opacity: 0.9;
+}
+  
+/* Company Overview + Download */
+.company-overview {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 2rem;
+    align-items: center;
+    padding: 3rem 1rem;
+}
+.company-overview .overview-text h2 {
+    color: var(--brand-deep);
+    font-size: 1.75rem;
+    margin-bottom: 1rem;
+}
+.company-overview .overview-text p {
+    margin-bottom: 1rem;
+}
+.company-overview .btn-download {
+    display: inline-block;
+    margin-top: 1.5rem;
+    padding: 0.75rem 1.5rem;
+    background-color: var(--brand-bright);
+    color: #fff;
+    text-decoration: none;
+    border-radius: 0.25rem;
+    transition: background-color 0.3s;
+}
+.company-overview .btn-download:hover {
+    background-color: var(--brand-deep);
+}
+.company-overview .overview-image img {
+    width: 100%;
+    border-radius: 0.5rem;
+    display: block;
+}
+  
+/* Timeline (“Trip Down Memory Lane”) */
+.timeline {
+    background-color: #fff;
+    padding: 4rem 1rem;
+}
+.timeline h2 {
+    text-align: center;
+    color: var(--brand-deep);
+    font-size: 1.75rem;
+    margin-bottom: 3rem;
+}
+.timeline-track {
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    gap: 2rem;
+    padding: 0 1rem;
+}
+.timeline-item {
+    position: relative;
+    flex: 1;
+    text-align: start;
+    z-index: 1;
+    padding: 0 0.5rem;
+}
+.timeline-item .marker {
+    display: block;
+    margin: 0;
+    width: 14px;
+    height: 14px;
+    background-color: #fff;
+    border: 3px solid var(--brand-bright);
+    border-radius: 50%;
+    position: relative;
+    top: -0.25rem;
+}
+.timeline-item h3 {
+    margin-top: 1rem;
+    font-size: 1.125rem;
+    color: var(--brand-bright);
+}
+.timeline-item p {
+    margin-top: 0.5rem;
+    color: var(--text-colour);
+    line-height: 1.4;
+}
+  
+/* Team Section */
+.team {
+    padding: 3rem 1rem 4rem;
+}
+.team h2 {
+    text-align: center;
+    color: var(--brand-deep);
+    font-size: 1.75rem;
+    margin-bottom: 2rem;
+}
+.team-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 2rem;
+    margin: 0 auto;
+    max-width: 1200px;
+    padding: 0 1rem;
+}
+
+.team-grid .agent-card img {
+    transform: translateX(30%);
+    width: 200px;
+    object-fit: cover;
+    border-radius: 15px;
+    margin: 0 auto 1rem;
+}
+.team-grid .agent-card h3 {
+    color: var(--brand-bright);
+    font-size: 1.3rem;
+    margin-bottom: 0.25rem;
+}
+.team-grid .agent-card h4 {
+    color: var(--brand-deep);
+    font-size: 1rem;
+    margin-bottom: 0.25rem;
+}
+.team-grid .agent-card p {
+    opacity: 0.8;
+    font-size: 0.95rem;
+}
+  
+/* Responsive Breakpoints */
+@media screen and (min-width: 768px) {
+    .company-overview {
+        grid-template-columns: 1fr 1fr;
+    }
+    .timeline-track {
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: flex-start;
+        padding: 0;
+        position: relative;
+    }
+    .timeline-track::before {
+        content: "";
+        position: absolute;
+        top: 0.1rem;
+        left: 0;
+        right: 0;
+        height: 2px;
+        background-color: var(--brand-bright);
+        z-index: 0;
+    }
+    .timeline-item .marker {
+        display: flex;
+        justify-self: center;
+    }
+    .timeline-item {
+        flex: 1;
+        padding: 0 0.5rem;
+        text-align: center;
+    }
+    .team-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .team-grid .agent-card img {
+        transform: translateX(0%);
+    }
+}
+  
+@media screen and (min-width: 1024px) {
+    .about-hero {
+        padding: 5rem 1rem;
+    }
+    .about-hero h1 {
+        font-size: 3rem;
+    }
+    .company-overview {
+        padding: 4rem 0;
+    }
+    .timeline {
+        padding: 5rem 0;
+    }
+    .team {
+        padding: 5rem 0;
+    }
+}
+  

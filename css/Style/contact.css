@@ -1,0 +1,151 @@
+.contact-page .container {
+  width: 100%;
+  padding: 1.5rem 1rem;
+  font-family: sans-serif;
+  color: #333;
+}
+
+/* Header */
+.contact-header h1 {
+  font-size: 1.75rem;
+  color: var(--brand-deep);
+  margin-bottom: 0.5rem;
+}
+.contact-header p {
+  font-size: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+/* Stack Layout for Mobile */
+.contact-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+/* Form Section */
+.contact-form-wrap {
+  background: #fff;
+  padding: 1rem;
+  border-radius: 0.5rem;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+.contact-form .form-row {
+  margin-bottom: 1rem;
+}
+.contact-form label {
+  display: block;
+  margin-bottom: 0.25rem;
+  font-weight: 600;
+}
+.contact-form input, .contact-form select, .contact-form textarea {
+  width: 100%;
+  padding: 0.6rem;
+  border: 1px solid #ccc;
+  border-radius: 0.25rem;
+  font-size: 1rem;
+}
+.contact-form select {
+  appearance: none;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6'%3E%3Cpath fill='%23666' d='M0 0l5 6 5-6z'/%3E%3C/svg%3E") no-repeat right 0.75rem center;
+  background-size: 10px 6px;
+}
+.contact-form .two-cols {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+/* Submit Button */
+.btn-submit {
+  background: var(--brand-bright);
+  color: #fff;
+  padding: 0.75rem;
+  width: 100%;
+  border: none;
+  border-radius: 0.25rem;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.btn-submit:hover {
+  background: var(--brand-deep);
+}
+
+/* Contact Info Section */
+.contact-details {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+.detail-box {
+  background: #fff;
+  padding: 1rem;
+  border-radius: 0.5rem;
+  border: 1px solid #eee;
+}
+.detail-box h3 {
+  margin-top: 0;
+  margin-bottom: 0.5rem;
+  color: var(--brand-deep);
+}
+.support-box {
+  border: 2px solid var(--brand-bright);
+}
+.support-box a {
+  color: var(--brand-bright);
+  text-decoration: none;
+}
+.support-box a:hover {
+  text-decoration: underline;
+}
+
+/* Media Query for Tablets (768px and up) */
+@media screen and (min-width: 768px) {
+  .contact-grid {
+    flex-direction: row;
+    gap: 2rem;
+  }
+  .contact-form-wrap {
+    flex: 2;
+  }
+  .contact-details {
+    flex: 1;
+  }
+  .contact-form .two-cols {
+    flex-direction: row;
+  }
+}
+
+/* Media Query for Desktop (1024px and up) */
+@media screen and (min-width: 1024px) {
+  .contact-page .container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 2rem 1rem;
+  }
+
+  .contact-header h1 {
+    font-size: 2.25rem;
+  }
+
+  .contact-form-wrap {
+    padding: 2rem;
+  }
+
+  .contact-form input,
+  .contact-form select,
+  .contact-form textarea {
+    font-size: 1.1rem;
+    padding: 0.75rem 1rem;
+  }
+
+  .btn-submit {
+    max-width: 200px;
+    padding: 0.75rem 1.5rem;
+  }
+
+  .detail-box {
+    padding: 1.5rem;
+  }
+}

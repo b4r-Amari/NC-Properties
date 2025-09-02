@@ -1,0 +1,456 @@
+/* Variables & Reset */
+:root {
+  --brand-deep: rgb(75, 0, 0);
+  --brand-bright: rgb(187, 0, 0);
+  --text-colour: #333;
+  --max-width: 1100px;
+  --nav-font: 'Open Sans', sans-serif;
+  --nav-size: 16px;
+  --nav-spacing: 1rem;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Roboto, sans-serif;
+}
+
+body {
+  background-color: whitesmoke;
+}
+
+a {
+  text-decoration: none;
+}
+
+button, p {
+  font-size: 15px;
+}
+
+h2 {
+  font-size: 30px;
+  text-align: center;
+  font-weight: 600;
+  padding-bottom: 10px;
+}
+
+/* Header */
+.site-header {
+  background: #fff;
+  border-bottom: 1px solid #eee;
+  position: sticky;
+  top: 0;
+  box-shadow: 0px 2px 5px rgb(211, 211, 211);
+  z-index: 1000;
+}
+
+.header-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 30px;
+}
+
+.logo img {
+  width: 250px;
+}
+
+/* Mobile-First Navigation Hiding */
+.navigation,
+.account-icons,
+.divider {
+  display: none;  /* hide desktop nav icons and divider by default */
+}
+
+/* Mobile Menu */
+.mobile-menu {
+  display: block;
+}
+.mobile-menu input#check {
+  display: none;
+}
+
+/* Overlay */
+.overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.5);
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.3s ease;
+  z-index: 900;
+}
+
+/* Panel */
+.side-nav {
+  position: fixed;
+  top: 0; left: 0; bottom: 0;
+  width: 280px;
+  background: var(--brand-deep);
+  transform: translateX(-100%);
+  transition: transform 0.3s ease;
+  z-index: 950;
+  padding-top: 3rem;
+  overflow-y: auto;
+}
+
+/* Close Button */
+.side-nav .closebtn {
+  position: absolute;
+  top: 1rem; right: 1rem;
+  font-size: 2rem;
+  color: #fff;
+  cursor: pointer;
+}
+
+/* Main List */
+.side-nav > ul {
+  list-style: none;
+}
+.side-nav > ul > li {
+  position: relative;
+}
+.side-nav > ul > li > a , .submenu-dropdown{
+  display: block;
+  padding: var(--nav-spacing) 1rem;
+  color: #fff;
+  font-weight: 600;
+  text-decoration: none;
+  transition: background 0.3s;
+}
+.side-nav > ul > li > a:hover {
+  background: var(--brand-bright);
+}
+
+/* Sub-Menu */
+.sub-list {
+  list-style: none;
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.3s ease;
+  background: rgba(255,255,255,0.1);
+}
+.side-nav li:hover > .sub-list,
+.side-nav li:focus-within > .sub-list {
+  max-height: 500px;
+}
+.sub-list li a , .submenu-dropdown{
+  display: block;
+  padding: calc(var(--nav-spacing)/2) 2rem;
+  font-size: 0.9em;
+  color: #eee;
+  transition: background 0.3s;
+}
+.sub-list li a:hover {
+  background: rgba(255,255,255,0.2);
+}
+
+/* Base: hide all submenus */
+.sub-list {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.3s ease;
+}
+
+/* Show when parent is focused (i.e., clicked) */
+.submenu-dropdown:focus-within > .sub-list {
+  max-height: 500px; /* Enough to show all items */
+}
+
+/* Optional: rotate chevron on open */
+.submenu-dropdown:focus-within > label .submenu-indicator {
+  transform: rotate(180deg);
+  transition: transform 0.3s;
+}
+
+/* Accessibility: ensure label indicates focus */
+.submenu-dropdown:focus-within > label {
+  outline: 2px solid var(--brand-bright);
+  outline-offset: 4px;
+}
+
+/* Styling for the submenu items */
+.sub-list li a {
+  display: block;
+  padding: 0.5rem 2rem;
+  color: #eee;
+  text-decoration: none;
+  transition: background 0.2s;
+}
+.sub-list li a:hover {
+  background: rgba(255,255,255,0.2);
+}
+
+/* Toggle States */
+#check:checked ~ .overlay {
+  opacity: 1;
+  visibility: visible;
+}
+#check:checked ~ .side-nav {
+  transform: translateX(0);
+}
+
+/* Footer */
+/* Container */
+.site-footer {
+  background-color: #03132b;
+  color: #cccccc;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+/* Top area */
+.footer-top {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 40px 20px;
+  display: grid;
+  grid-template-areas:
+    "logo"
+    "cols"
+    "social";
+  gap: 30px;
+  text-align: center;
+}
+
+
+/* Logo */
+.footer-logo {
+  grid-area: logo;
+}
+.footer-logo img {
+  width: 140px;
+}
+
+/* Columns */
+.footer-columns {
+  grid-area: cols;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 30px;
+}
+.footer-col h4 {
+  color: #ffffff;
+  font-size: 16px;
+  margin-bottom: 12px;
+  font-weight: 600;
+}
+.footer-col ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.footer-col li {
+  margin-bottom: 8px;
+}
+.footer-col li:last-child {
+  margin-bottom: 0;
+}
+.footer-col a {
+  color: #cccccc;
+  text-decoration: none;
+  transition: color 0.2s;
+}
+.footer-col a:hover {
+  color: #ffffff;
+  text-decoration: underline;
+}
+
+/* Social icons */
+.footer-social {
+  grid-area: social;
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+}
+.footer-social a {
+  color: #cccccc;
+  font-size: 18px;
+  transition: color 0.2s;
+}
+.footer-social a:hover {
+  color: #ffffff;
+}
+
+/* Bottom bar */
+.footer-bottom {
+  border-top: 1px solid #1f2a36;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  font-size: 12px;
+}
+.footer-bottom p {
+  margin: 0;
+  color: #777777;
+}
+.footer-links {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  padding: 0;
+  margin: 0;
+}
+.footer-links a {
+  color: #777777;
+  text-decoration: none;
+  transition: color 0.2s;
+}
+.footer-links a:hover {
+  color: #cccccc;
+  text-decoration: underline;
+}
+
+/* Tablet: show desktop nav, hide mobile menu */
+@media screen and (min-width: 768px) {
+  .navigation,
+  .account-icons,
+  .divider {
+    display: flex;
+    align-items: center;
+  }
+  /* Whole Navigation Section */
+  .site-header section {
+    display: grid;
+    grid-template-columns: 2fr 1px 0.3fr;
+    gap: 10px;
+  }
+
+  .site-header section .divider {
+    border-left: 1px solid #666;
+  }
+
+  /* Navigation */
+  .navigation .nav-list {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    gap: 20px;
+    padding: 0;
+  }
+
+  .navigation .nav-item a {
+    color: #000;
+    font-weight: 500;
+    font-size: 17px;
+    transition: color 0.3s;
+  }
+
+  .navigation .nav-item a:hover {
+    color: #494949;
+  }
+
+  .navigation .nav-item a::after {
+    content: '';
+    display: block;
+    width: 0;
+    height: 2px;
+    background: #494949;
+    transition: width 0.5s;
+    margin-top: 4px;
+  }
+
+  .navigation .nav-item a:hover::after {
+    width: 100%;
+  }
+
+
+  /* Dropdown */
+  /* Base nav styles */
+  .navigation .nav-list {
+    display: flex;
+    gap: 2rem;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  .navigation .nav-list .nav-item {
+    position: relative;
+  }
+
+  /* Hide submenu by default */
+  .navigation .nav-list .nav-item > .dropdown-menu {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background: #fff;
+    padding: 0.5rem 0;
+    box-shadow: 0 4px 8px rgb(0,0,0);
+    border-radius: 0.25rem;
+    min-width: 180px;
+    z-index: 1000;
+  }
+
+  /* Show submenu on hover */
+  .navigation .nav-list .nav-item:hover > .dropdown-menu {
+    display: block;
+  }
+
+  /* Submenu items styling */
+  .navigation .nav-list .dropdown-menu li {
+    list-style: none;
+  }
+  .navigation .nav-list .dropdown-menu li a {
+    display: block;
+    padding: 0.5rem 1rem;
+    text-decoration: none;
+    color: #333;
+  }
+  .navigation .nav-list .dropdown-menu li a:hover {
+    background: #f5f5f5;
+  }
+
+  /* Account Icons */
+  .account-icons {
+    display: flex;
+    gap: 20px;
+  }
+
+  .account-icons a {
+    font-size: 18px;
+    color: #333;
+    transition: color 0.2s ease;
+  }
+
+  .account-icons a:hover {
+    color: #e60023;
+  }
+  .mobile-menu {
+    display: none;
+  }
+  /* Slight adjustments for nav-list on tablet */
+  .navigation .nav-list {
+    gap: 1.5rem;
+  }
+  .footer-top {
+    grid-template-areas: "logo cols social";
+    grid-template-columns: auto 1fr auto;
+    align-items: start;
+    text-align: left;
+  }
+  .footer-bottom {
+    flex-direction: row;
+    justify-content: space-between;
+    padding: 20px 40px;
+  }
+  .footer-social {
+    justify-content: flex-end;
+  }
+}
+
+/* Desktop: keep styling, same as tablet breakpoint */
+@media screen and (min-width: 1024px) {
+  .navigation,
+  .account-icons,
+  .divider {
+    display: flex;
+  }
+  .mobile-menu {
+    display: none;
+  }
+}
